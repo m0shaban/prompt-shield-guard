@@ -52,7 +52,7 @@ Homepage = "https://github.com/m0shaban/prompt-shield-guard"
 Documentation = "https://github.com/m0shaban/prompt-shield-guard#readme"
 Repository = "https://github.com/m0shaban/prompt-shield-guard"
 Issues = "https://github.com/m0shaban/prompt-shield-guard/issues"
-"Author Portfolio" = "https://msalatmani.org"
+Website = "https://nisronix.com"
 
 [tool.setuptools.packages.find]
 where = ["src"]
