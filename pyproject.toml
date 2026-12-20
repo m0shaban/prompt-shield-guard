@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prompt-shield-guard"
-version = "0.2.0"
+version = "0.3.0"
 description = "Zero-Dependency English & Arabic Prompt Injection Defender, Deobfuscator & RAG Context Guardrail"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -20,6 +20,8 @@ keywords = [
     "arabic-nlp",
     "rag-security",
     "ai-safety",
+    "mcp",
+    "model-context-protocol",
     "python",
 ]
 classifiers = [
@@ -46,6 +48,9 @@ dev = [
     "mypy>=1.10.0",
     "build>=1.2.0",
 ]
+
+[project.scripts]
+prompt-shield-guard-mcp = "prompt_shield_guard.mcp_server:main"
 
 [project.urls]
 Homepage = "https://github.com/m0shaban/prompt-shield-guard"

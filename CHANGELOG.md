@@ -5,6 +5,12 @@ All notable changes to `prompt-shield-guard` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-12-20
+
+### Added
+- Zero-dependency MCP (`stdio` JSON-RPC 2.0) server (`prompt_shield_guard.mcp_server`) and `prompt-shield-guard-mcp` CLI entry point exposing `scan_prompt`, `filter_rag_chunks`, and `sanitize_input`.
+- End-to-end subprocess stdio MCP server test suite (`tests/test_mcp_server.py`).
+
 ## [0.2.0] - 2026-12-18
 
 ### Added

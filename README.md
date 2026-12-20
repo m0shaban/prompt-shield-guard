@@ -110,6 +110,24 @@ python benchmarks/run_benchmark.py
 
 ---
 
+## MCP Server (Claude Desktop / Cursor / Antigravity)
+
+`prompt-shield-guard` ships a zero-dependency **Model Context Protocol (MCP)** stdio server exposing `scan_prompt`, `filter_rag_chunks`, and `sanitize_input`:
+
+```json
+{
+  "mcpServers": {
+    "prompt-shield-guard": {
+      "command": "prompt-shield-guard-mcp"
+    }
+  }
+}
+```
+
+Or invoke directly: `python -m prompt_shield_guard.mcp_server`.
+
+---
+
 ## Development & Verification
 
 ```bash
@@ -128,4 +146,4 @@ mypy src
 
 Distributed under the **MIT License**. See [LICENSE](LICENSE).
 
-- **Author:** [Mohamed Shaban](https://github.com/m0shaban) — Applied AI & Solutions Engineer ([nisronix.com](https://nisronix.com))
+- **Author:** [Mohamed Shaban](https://github.com/m0shaban) — Forward Deployed Engineer (FDE) / AI Solutions Engineer · [Nisronix](https://nisronix.com) (`m.shaban@nisronix.com` · `info@nisronix.com`)
